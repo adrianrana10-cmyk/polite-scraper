@@ -71,3 +71,9 @@ exponential backoff (that's next week's assignment, A16). -->
 
 <!-- TODO: your own words, per Stage 6 — official API when one exists, never bypass
 logins/paywalls/blocks, collect only what's needed. -->
+
+- **robots.txt result:** `https://books.toscrape.com/robots.txt` returns 404 (Not Found).
+  No robots.txt exists, so there is no explicit crawl policy to follow. This is not a
+  permission grant — it just means the site owner set no machine-readable rule. I am
+  compensating by self-imposing limits: 3 pages only, 500ms+ delay between requests,
+  a real identifying user-agent, and a hard stop on repeat/bulk requests beyond scope.
