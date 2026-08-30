@@ -1,0 +1,18 @@
+# Cache (dev-only, never publish — the assignment explicitly says gitignore this)
+cache/*.html
+!cache/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
